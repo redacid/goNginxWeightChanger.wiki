@@ -1,3 +1,15 @@
+# Get started
+1. Generate ssh keys and upload it to all servers.
+2. After install and configure snmpd on all backends.
+
+`apt-get install snmpd`
+
+3. Edit configuration file
+4. Run
+
+
+
+
 # Configuration file config.json
 
 ```
