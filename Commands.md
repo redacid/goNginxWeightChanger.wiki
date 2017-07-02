@@ -20,7 +20,7 @@
 
 `./goNginxWeightChanger -command snmpGetLoad`
 
-## Get Stats from servers and send it to e-mail
+## Get Stats from server and send it to e-mail
 
 `./goNginxWeightChanger -command getSrvStats -SrvName <hostname>`
 
